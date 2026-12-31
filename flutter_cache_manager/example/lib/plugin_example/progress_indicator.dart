@@ -1,3 +1,5 @@
+// Keep SDK Material until the example can migrate its theme and widgets together.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 
