@@ -1,3 +1,5 @@
+// Keep SDK Material until the example can migrate its theme and widgets together.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 /// A [FloatingActionButton] used for downloading a file in [CacheManagerPage]

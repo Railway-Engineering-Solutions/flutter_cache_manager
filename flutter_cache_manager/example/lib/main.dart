@@ -2,6 +2,8 @@ import 'package:baseflow_plugin_template/baseflow_plugin_template.dart';
 import 'package:example/plugin_example/download_page.dart';
 import 'package:example/plugin_example/floating_action_button.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
+// Keep SDK Material until the example can migrate its theme and widgets together.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 
